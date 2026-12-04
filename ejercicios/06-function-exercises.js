@@ -70,8 +70,6 @@ function esPrimo (num){
 let primo = esPrimo(10)
 console.log(primo)
 
-
-
 // 6. Crea una función que reciba dos arrays y devuelva un nuevo array que contenga los elementos comunes entre ambos.
 
 // 7. Crea una función que reciba un array de números y devuelva la suma de todos los números pares.
