@@ -115,6 +115,127 @@ let resultado1 = ""
 
 for (let letra of name){
     resultado1 += letra + "-"
-    resultado2 = resultado1.slice(0, -1)
 }
+let resultado2 = resultado1.slice(0, -1)
 console.log(resultado2)
+
+// Pares a un array nuevo. Dado [3, 8, 15, 22, 7, 10], 
+// crea un array nuevo solo con los pares: [8, 22, 10]. Mezcla tu ejercicio 3 (pares) con el 10 (push).
+
+let numbersArray1 = [3, 8, 15, 22, 7, 10]
+let pares = []
+
+for (let number of numbersArray1){
+    if (number % 2 === 0){
+        pares.push(number)
+    }
+}
+console.log(pares)
+
+// Mayor de un array. Dado [4, 19, 7, 25, 12],
+// encuentra el número más grande SIN usar Math.max. Debe dar 25.
+
+let numbers1 = [4, 19, 7, 25, 12]
+let max = numbers1[0]
+
+for (let number of numbers1){
+    if (number > max){
+        max = number
+    }
+}
+console.log(max)
+
+let numbers2 = [4, 19, 7, 25, 12]
+let max1 = numbers2[0]
+
+i = 1
+while (i < numbers2.length){
+    if (numbers2[i] > max1){
+        max1 = numbers2[i]
+    }
+    i++
+}
+console.log(max1)
+
+//
+
+let x = 0
+let y = 1
+
+for (i = 0; i < 10; i++){
+    console.log(x)
+    let next = x + y
+    x = y
+    y = next
+}
+
+let semanas = 0
+let ahorros = 0
+
+while (ahorros < 1000){
+    ahorros += 150
+    semanas++
+}
+console.log(semanas)
+
+// Extra 5. Dado el array [20, 15, 30, 10, 25],
+// suma los números EN ORDEN hasta que el total pase de 50.
+// Imprime cuántos números tuviste que sumar y cuál fue el total.
+// Debe dar: 3 números, total 65.
+
+let arrayEjercicio5 = [20, 15, 30, 10, 25]
+let sumaNumero = 0
+let indice = 0
+
+while (sumaNumero < 50){
+    sumaNumero += arrayEjercicio5[indice]
+    indice++
+}
+console.log(sumaNumero, indice)
+
+let frutas = ["manzana", "pera", "uva"]
+
+for (let i = 0; i < frutas.length; i++ ){
+    console.log(`Casillero ${i}: ${frutas[i]}`)
+}
+
+let num = [10, 20, 30]
+let sum = 0
+let sumLlaves = 0
+
+for (let j = 0; j < num.length; j++){
+    sum += num[j]
+    sumLlaves += j
+
+}
+console.log(sum, sumLlaves )
+
+// Extra 6. Dado ["rojo", "verde", "azul", "verde"],
+// imprime EN QUÉ POSICIÓN está cada "verde".
+// Debe imprimir: 1 y 3
+
+let colores = ["rojo", "verde", "azul", "verde"]
+
+
+for (let i = 0; i < colores.length; i ++){
+    if (colores[i] === "verde"){
+        console.log(i)
+    }
+}
+
+// Extra 7. Dado [4, 19, 7, 25, 12],
+// encuentra el número MAYOR y también EN QUÉ POSICIÓN está.
+// Debe imprimir: "El mayor es 25 y está en la posición 3"
+
+let num1 = [4, 19, 7, 25, 12]
+let numMax = num1[0]
+let numVar = 0
+
+for (let i = 0; i < num1.length; i++){
+    let number = num1[i]
+    if (number > numMax){
+        numMax = number
+        numVar = i
+    }
+}
+console.log(`El número mayor es: ${numMax} y esta en la posición ${numVar}`)
